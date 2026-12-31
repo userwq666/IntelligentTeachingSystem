@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "class_info (2).sql",
+      "sha256": "b6d216e2ac89c1261afbd414522174f109bacb20e36ff3787ce740f8b6e9a99f"
+    },
+    {
+      "path": "class_student (2).sql",
+      "sha256": "69b2fe9ba29593cb92f3d6baf1174e8cb95f4612b1a4957a6e1a1df13b344bac"
+    },
+    {
+      "path": "sys_user (2).sql",
+      "sha256": "7f091737e7538be3d95c7886cabef955f4398d1e05d0528712be48633aa9b5fb"
+    }
+  ]
+}
